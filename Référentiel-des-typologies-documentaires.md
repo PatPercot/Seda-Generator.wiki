@@ -23,6 +23,8 @@ Ces informations sont mises à jour en fonction de l’évolution de la législa
 
 Ce schéma illustre de façon succincte les interconnexions (seules les applications liées aux profils d'archivage sont illustrées).
 
+> Note mai 2018 : dans le schéma ci-dessous, SHERPA peut être remplacé par n'importe que éditeur de profils. Dans le cas d'Agape, le choix de la typologie documentaire est à la charge de l'archiviste qui rédige le profil d'archivage. Dans le cas de SHERPA, les développements n'ont pas encore été réalisés mais pourraient être envisagés.
+
 ![Représentation du référentiel de typologies documentaires](https://github.com/PatPercot/Seda-Generator/blob/master/Documentation/Presentation/referentiel-2016-12-16%2009.38.29-1.jpg)
 
 
