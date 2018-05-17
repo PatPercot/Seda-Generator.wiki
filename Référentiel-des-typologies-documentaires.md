@@ -2,6 +2,10 @@
 
 À ma connaissance, c'est le SAEM qui est à l'origine de cette notion de référentiel de typologies documentaires [http://www.saem.e-bordeaux.org/](http://www.saem.e-bordeaux.org/)
 
+> Commentaire de Patrick Percot mai 2018
+
+> Aujourd'hui, la publication par Libriciel SCOP d'une solution de référentiel correspondant à nos attentes est annoncée comme imminente. Les éléments décrits ci-dessous pourront dorénavant être mis en œuvre.
+
 > Commentaire du SAEM décembre 2016:
 
 > Nous avons uniquement imaginé un outil permettant de consommer des vocabulaires contrôlés (dont ceux publiés par le SIAF) ou d'en gérer d'autres et de lier ces vocabulaires aux acteurs de l'archivage et aux profils de versement.
