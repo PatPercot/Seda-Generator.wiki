@@ -75,9 +75,11 @@ Ces informations sont laissées vides, mais requises dans le profil.
 
 Lors de la lecture du profil d’archivage, le générateur ProBANT récupère les informations liées à la typologie documentaire et les insère dans le bordereau de transfert.
 
-### Vie des documents avant l'archivage
+### Vie des documents dans les applications métier avant l'archivage
 
 Le logiciel de GED (par exemple, mais d'autres applications métier pourraient évoluer dans ce sens) applique dynamiquement les règles définies par le référentiel aux documents qui sont créés.
+
+> Note mai 2018 : cela ne concerne pas que l'archivage, mais aussi l'élimination des documents (à la fin de la DUC, le logiciel métier peut éliminer les documents qui ont déjà été transférés vers le SAE).
 
 ### Vie des archives 
 
